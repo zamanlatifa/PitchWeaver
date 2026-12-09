@@ -122,6 +122,10 @@
       .side h1 { font-size: 2rem; }
       .staff { display: none; }
     }
+
+    .check { display: flex; gap: 10px; align-items: flex-start; font-size: 0.9rem; margin: 4px 0 8px; line-height: 1.4; }
+    .check input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--orange); flex-shrink: 0; }
+    .check a { color: var(--orange-ink); font-weight: 600; text-underline-offset: 3px; }
   </style>
 </head>
 <body>
@@ -196,6 +200,7 @@
         <label>Password (at least 8 characters)</label>
         <input type="password" id="signup-password" placeholder="••••••••" required minlength="8">
       </div>
+      <label class="check"><input type="checkbox" required> <span>I have read the <a href="privacy.html" target="_blank">privacy notice</a> and agree to PitchWeaver storing my information as described.</span></label>
       <button type="submit" class="btn-submit" id="btn-signup">Create Account</button>
     </form>
 
